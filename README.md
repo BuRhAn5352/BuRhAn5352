@@ -1,81 +1,54 @@
-# BURHANUDDIN CONTRACTOR
+ <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D0D0F&height=5&section=header" width="100%" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=3000&pause=1000&color=B58A65&center=true&vCenter=true&width=500&lines=SOFTWARE+%2F+AI+ENGINEERING;MACHINE+LEARNING+%2F+SYSTEMS;ALWAYS+BUILDING%2C+ALWAYS+LEARNING." alt="Typing introduction" />
+
+# burhan
 
 **AI Engineer · Developer · Builder**
 
-*Interested in the systems behind intelligent applications.*
+*Curious about how things work. Interested in building things that matter.*
 
-[LinkedIn](https://www.linkedin.com/in/burhanuddin-contractor-0b6686258/) / [X](https://x.com/burhanacxs) / [Voyaige](https://thevoyaige.in)
+[LinkedIn](https://www.linkedin.com/in/burhanuddin-contractor-0b6686258/) &nbsp; / &nbsp; [X](https://x.com/burhanacxs) &nbsp; / &nbsp; [Voyaige](https://thevoyaige.in)
 
----
-
-### About
-
-I work across machine learning, NLP, LLM applications, and backend engineering.
-
-I'm interested in understanding how things work beneath the surface: from data and models to APIs, infrastructure, and the systems that bring everything together.
-
-I co-founded [Voyaige](https://thevoyaige.in), where I explore AI-powered applications, agents, and automation.
-
-```python
-class Burhan:
-    role = "AI Engineer & Builder"
-
-    interests = [
-        "Machine Learning",
-        "LLM Applications",
-        "Backend Systems",
-        "Open Source",
-    ]
-
-    outside_work = ["Cricket", "Chess", "Poetry"]
-```
-
-### Selected work
-
-**01. Talent Intelligence Platform**
-
-Resume analysis and candidate intelligence using NLP and machine learning.
-
-`Python` `FastAPI` `Scikit-learn` `NLP`
-
-[Repository ↗](https://github.com/BuRhAn5352/Talent_intelligence_platform)
-
-**02. SafeFoodonPlate**
-
-A Telegram-based food safety assistant with dietary preferences and persistent user profiles.
-
-`Python` `LLMs` `Groq` `SQLite`
-
-[Repository ↗](https://github.com/BuRhAn5352/SafeFoodonPlate)
-
-**03. Dual AI Assistant Comparison**
-
-An experiment comparing model responses through structured prompts and LLM-as-judge evaluation.
-
-`Qwen` `Claude` `Hugging Face` `LLM Evaluation`
-
-[Explore repositories ↗](https://github.com/BuRhAn5352?tab=repositories)
-
-### Toolkit
-
-**Languages & Data**
-
-Python · SQL · NumPy · Pandas · Scikit-learn
-
-**AI & Machine Learning**
-
-Machine Learning · NLP · LLMs · RAG · LangChain · LangGraph
-
-**Backend & Tools**
-
-FastAPI · SQLite · PostgreSQL · Git · Docker
-
-### Beyond the terminal
-
-Currently interested in model behaviour, synthetic data, and the engineering challenges behind reliable AI systems.
-
-Outside technology: cricket, chess, and poetry.
+</div>
 
 ---
 
-<sub>LEARN. BUILD. UNDERSTAND. REPEAT.</sub>
+### 01 / ABOUT
+
+Computer Engineering graduate interested in artificial intelligence, machine learning, and software engineering.
+
+I enjoy working across the stack, understanding the systems behind applications, and learning through building.
+
+### 02 / INTERESTS
+
+`Machine Learning` · `NLP` · `LLM Applications` · `Backend Engineering` · `AI Systems`
+
+### 03 / TOOLKIT
+
+**Languages**  
+Python · SQL · Java
+
+**AI & Data**  
+Scikit-learn · Pandas · NumPy · LangChain · LangGraph
+
+**Backend & Tools**  
+FastAPI · PostgreSQL · SQLite · Git · Docker
+
+### 04 / ELSEWHERE
+
+Cricket, chess, poetry, and the occasional late-night debugging session.
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=5A252C&height=2&section=footer" width="100%" />
+
+<sub>LEARN / BUILD / UNDERSTAND / REPEAT</sub>
+
+</div>
